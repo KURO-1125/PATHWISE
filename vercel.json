@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "api/generateRoadmap.js": {
+      "runtime": "nodejs18.x"
+    },
+    "api/saveRoadmap.js": {
+      "runtime": "nodejs18.x"
+    },
+    "api/updateProgress.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    }
+  ]
+}
